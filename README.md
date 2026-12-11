@@ -1,3 +1,5 @@
+# *This is a "fork" of the original `xcodegen` Fastlane plugin that hasn't been maintained in years. It is a work in progress, so use at your own risk. ;)
+
 # xcodegen_redux plugin
 
 [![fastlane Plugin Badge](https://rawcdn.githack.com/fastlane/fastlane/master/fastlane/assets/plugin-badge.svg)](https://rubygems.org/gems/fastlane-plugin-xcodegen_redux)
